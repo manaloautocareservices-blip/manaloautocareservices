@@ -1,0 +1,6 @@
+{
+  "name": "Manalo Auto Care Services",
+  "description": "Your Trusted One-Stop Auto Repair Shop in Taguig City. Preventive maintenance, engine diagnostics, brake and suspension repair, and auto aircon servicing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
